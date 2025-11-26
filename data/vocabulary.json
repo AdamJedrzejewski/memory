@@ -1,0 +1,22 @@
+{
+  "food": [
+    { "en": "apple", "pl": "jabłko", "icon": "apple.png" },
+    { "en": "bread", "pl": "chleb", "icon": "bread.png" },
+    { "en": "cheese", "pl": "ser", "icon": "cheese.png" },
+    { "en": "milk", "pl": "mleko", "icon": "milk.png" },
+    { "en": "carrot", "pl": "marchewka", "icon": "carrot.png" },
+    { "en": "banana", "pl": "banan", "icon": "banana.png" },
+    { "en": "fish", "pl": "ryba", "icon": "fish.png" },
+    { "en": "cake", "pl": "ciasto", "icon": "cake.png" }
+  ],
+  "animals": [
+    { "en": "cat", "pl": "kot", "icon": "cat.png" },
+    { "en": "dog", "pl": "pies", "icon": "dog.png" },
+    { "en": "bird", "pl": "ptak", "icon": "bird.png" },
+    { "en": "cow", "pl": "krowa", "icon": "cow.png" },
+    { "en": "horse", "pl": "koń", "icon": "horse.png" },
+    { "en": "frog", "pl": "żaba", "icon": "frog.png" },
+    { "en": "bear", "pl": "niedźwiedź", "icon": "bear.png" },
+    { "en": "elephant", "pl": "słoń", "icon": "elephant.png" }
+  ]
+}
